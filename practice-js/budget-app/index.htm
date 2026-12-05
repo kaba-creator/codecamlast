@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+    
+    <main>
+        <div class="container">
+            <h1>Budgeting App</h1>
+            <form id="buget-form">
+                <label for="income">Total Monthly Income</label><br>
+                <input type="number" placeholder=".e.g. 2000" min="0" id="income" required/>
+
+                <fieldset id="rent">
+                    <legend>Rent</legend>
+                    <label for="rent-amount">Rent Amount</label><br/>
+                    
+                    <input type="number" min="0" placeholder="e.g 1000" id="rent-amount"/> 
+                   
+                </fieldset>
+
+                <fieldset id="food">
+                    <legend>Food</legend>
+                    <div class="input-container">
+                        <!-- <input type="number" min="0" placeholder="e.g 100"/> -->
+                    </div>
+                   
+                </fieldset>
+
+                <fieldset id="utilities">
+                    <legend>Utitlities</legend>
+                    <div class="input-container">
+                        <!-- <input type="number" min="0" placeholder="e.g. 100"/> -->
+                    </div>
+                    
+                </fieldset>
+
+                <fieldset id="entertainment">
+                    <legend>Entertainment</legend>
+                    <div class="input-container">
+                        <!-- <input type="number" min="0" placeholder="e.g. 200"/> -->
+                    </div>
+                    
+                </fieldset>
+
+                <div class="control">
+                    <span>
+                        <label for="entry-dropdown">Add expense to:</label><br>
+                        <select id="entry-dropdown" name="option">
+                            <option value="food" selected>Food</option>
+                            <option value="utilities">Utitlities</option>
+                            <option value="entertainment">Entertainment</option>
+
+                        </select><br>
+                        <button type="button" id="add-entry">Add Entry</button>
+                    </span>
+
+                </div>
+
+                <div>
+                    <button type="submit" id="calculate-entry">Calculate Remianing Burget</button><br>
+                    <button type="button" id="clear">Clear</button>
+                </div>
+            </form>
+
+            <div id="output" class="output hide"></div>
+        </div>
+       
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
